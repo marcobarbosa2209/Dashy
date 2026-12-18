@@ -1,0 +1,88 @@
+{
+  "identifier": "D4A5H001",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "39.99",
+      "familyShareable": false,
+      "internalID": "6740000003",
+      "localizations": [
+        {
+          "description": "Unlock every Dashy Pro feature, forever.",
+          "displayName": "Dashy Pro Lifetime",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "app.marcobarbosa.dashy.pro.lifetime",
+      "referenceName": "Dashy Pro Lifetime",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {},
+  "subscriptionGroups": [
+    {
+      "id": "22665520",
+      "localizations": [
+        {
+          "description": "Dashy Pro",
+          "displayName": "Dashy Pro",
+          "locale": "en_US"
+        }
+      ],
+      "name": "Dashy Pro",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "19.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "6740000002",
+          "introductoryOffer": {
+            "internalID": "6740000012",
+            "paymentMode": "free",
+            "subscriptionPeriod": "P1W"
+          },
+          "localizations": [
+            {
+              "description": "Every Dashy Pro feature, billed yearly.",
+              "displayName": "Dashy Pro Yearly",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "app.marcobarbosa.dashy.pro.yearly",
+          "recurringSubscriptionPeriod": "P1Y",
+          "referenceName": "Dashy Pro Yearly",
+          "subscriptionGroupID": "22665520",
+          "type": "RecurringSubscription",
+          "winbackOffers": []
+        },
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "2.99",
+          "familyShareable": false,
+          "groupNumber": 2,
+          "internalID": "6740000001",
+          "localizations": [
+            {
+              "description": "Every Dashy Pro feature, billed monthly.",
+              "displayName": "Dashy Pro Monthly",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "app.marcobarbosa.dashy.pro.monthly",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "Dashy Pro Monthly",
+          "subscriptionGroupID": "22665520",
+          "type": "RecurringSubscription",
+          "winbackOffers": []
+        }
+      ]
+    }
+  ],
+  "version": {
+    "major": 4,
+    "minor": 0
+  }
+}

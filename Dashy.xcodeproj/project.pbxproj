@@ -1,0 +1,947 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05BD47F9B81B02A54C1E03FA /* HereSpeedLimit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 046BEA01473841A7292019FF /* HereSpeedLimit.swift */; };
+		11088F173531B2813414E773 /* DashyLive.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = EC737865534EC29DCB30B92C /* DashyLive.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		1F5794A54CF72113B049A247 /* ProFeature.swift in Sources */ = {isa = PBXBuildFile; fileRef = D57431812804F02221379E94 /* ProFeature.swift */; };
+		21E306918DC592DF63C0260E /* LiveActivityController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32408AAE0DAA480C5330AF57 /* LiveActivityController.swift */; };
+		2370ECD7661E94A6112A8552 /* CameraRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBCD7904A5DCDB85685E46BB /* CameraRecorder.swift */; };
+		2633B8D252688790918E208E /* Support.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2D966C484A813074BF57463 /* Support.swift */; };
+		2D75F20C9722E56A3BCB1F7E /* DashyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 244239AD089D3F5002A2A21D /* DashyApp.swift */; };
+		2DDD701FD7FEE66DC20A7996 /* CloudBackup.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB0D6E51D19BC606E068DB3D /* CloudBackup.swift */; };
+		2E8EABCA8CC9129B6094F5B5 /* DashyStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38FA190097973BA71678E884 /* DashyStyle.swift */; };
+		3852668A761BE67F8191BE94 /* ScreenDim.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3280C4700797186D89E18925 /* ScreenDim.swift */; };
+		490B7D5A993DA567A194A0A9 /* Intents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76EA32CF785282BCA70E4A11 /* Intents.swift */; };
+		4AE7E1E1B16741F6E5915833 /* PiPManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BE001172033D702061D89FC /* PiPManager.swift */; };
+		4C721A5AE0058DDEB9DBEE3D /* SpeedLimitTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC54FD390C8C9827186706F /* SpeedLimitTests.swift */; };
+		4FBC076CA35125AF0A6D9FBC /* IncidentReport.swift in Sources */ = {isa = PBXBuildFile; fileRef = E88101986B89CF0AF195FB0E /* IncidentReport.swift */; };
+		523E09ECAD718C30C85B1B4C /* SpeedAlert.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8530ACCFB45C2EBCF19FABE7 /* SpeedAlert.swift */; };
+		5884FD2371BDF53F1D523E00 /* Entitlements.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB3B8B87A32463427A4C5080 /* Entitlements.swift */; };
+		66E0DD5B3FFB707568182EB4 /* SpeedLimitTiles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D12690923599BDB82943715 /* SpeedLimitTiles.swift */; };
+		6E2C7A692D8167F8A43F01E0 /* Trips.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3110F57CAA46C72C7D86D5BC /* Trips.swift */; };
+		74F4573FD0A4DDA167C60122 /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E872A7D5884310343C22028 /* StatsView.swift */; };
+		7D5CBE11D3C430ACBCB984F3 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C93DBF8DB23D6877BC38835A /* PaywallView.swift */; };
+		7FEF0E3E9227E4E44C87AF42 /* porto_osm.json in Resources */ = {isa = PBXBuildFile; fileRef = 7B601B34B65B4036EDF4978C /* porto_osm.json */; };
+		87A9BE08FF763831FA34901A /* SpeedLimit.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFF818D9778C2C7417CBE98E /* SpeedLimit.swift */; };
+		8CD2DB0F2A8DD051216AEA29 /* ReviewPromptTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A9985A4393CEC50B55CE36D /* ReviewPromptTests.swift */; };
+		9B16F1FAFE2C86E597C0210D /* PaywallScreenshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC2BB427BB60171C44EFA883 /* PaywallScreenshotTests.swift */; };
+		A19D99A3DBFDAC091EA5D59E /* Screens.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0AE56ACAC6F6A8E4E17B445 /* Screens.swift */; };
+		BA79530D4BBAD786E4F82D3C /* VideoWriterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 405B830050A528DCC49C5150 /* VideoWriterTests.swift */; };
+		BFBBB792E8FAE27F86D6C34C /* Dashy.storekit in Resources */ = {isa = PBXBuildFile; fileRef = FDFF6B5E00FFE040E0BAFB5E /* Dashy.storekit */; };
+		C42BCBFDB5908741CF550A75 /* StoreKitConfigTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BB1CE88446FC68450C20D30 /* StoreKitConfigTests.swift */; };
+		C886FEA8E8F2F3B576F6D73D /* ClipsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4CCB21453FF9346B7387833 /* ClipsView.swift */; };
+		D0CEAEC9267A9C2C39E21E83 /* RecordingActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8073A85E4368B709265CA7EC /* RecordingActivity.swift */; };
+		D2956B911F6FF5C6C7DD0650 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 061C7F6F037FF6C2B7ACECC0 /* SettingsView.swift */; };
+		D3FC88695D7960B9FE1EB463 /* DebugStats.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7B2F24EF934ED8C94206547 /* DebugStats.swift */; };
+		D55C1E90684B32894C4D4B68 /* DashyLiveBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08C2FE74CA10CED7327D1911 /* DashyLiveBundle.swift */; };
+		EA296F15760F79E409E7F127 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F0C87AB0D77F74FB052A53B6 /* Assets.xcassets */; };
+		EC566848781DF171CABC3EDB /* HereSpeedLimitTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 937380F9822489914C6B3D2C /* HereSpeedLimitTests.swift */; };
+		F83910BDB88AC968CE8DA126 /* ReviewPrompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BD31F7283267F66B466FAA6 /* ReviewPrompt.swift */; };
+		FC086339C6D2FD706E30800A /* RecordingActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8073A85E4368B709265CA7EC /* RecordingActivity.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8326EC1939A1EBE490252457 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 05730FE4015D98DE36509494 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 261ACAC3F7C117D092A4D274;
+			remoteInfo = Dashy;
+		};
+		8F50CADDBE65B65032BB4ED3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 05730FE4015D98DE36509494 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 261ACAC3F7C117D092A4D274;
+			remoteInfo = Dashy;
+		};
+		B1212BA7B502B895C6A62162 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 05730FE4015D98DE36509494 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 789E52CB6EFF0566E4753965;
+			remoteInfo = DashyLive;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		3C8CE122801C1E176643788B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				11088F173531B2813414E773 /* DashyLive.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		046BEA01473841A7292019FF /* HereSpeedLimit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HereSpeedLimit.swift; sourceTree = "<group>"; };
+		061C7F6F037FF6C2B7ACECC0 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		08C2FE74CA10CED7327D1911 /* DashyLiveBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashyLiveBundle.swift; sourceTree = "<group>"; };
+		1BD31F7283267F66B466FAA6 /* ReviewPrompt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewPrompt.swift; sourceTree = "<group>"; };
+		244239AD089D3F5002A2A21D /* DashyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashyApp.swift; sourceTree = "<group>"; };
+		2BB1CE88446FC68450C20D30 /* StoreKitConfigTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreKitConfigTests.swift; sourceTree = "<group>"; };
+		2BC54FD390C8C9827186706F /* SpeedLimitTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeedLimitTests.swift; sourceTree = "<group>"; };
+		2E872A7D5884310343C22028 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		3110F57CAA46C72C7D86D5BC /* Trips.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Trips.swift; sourceTree = "<group>"; };
+		32408AAE0DAA480C5330AF57 /* LiveActivityController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityController.swift; sourceTree = "<group>"; };
+		3280C4700797186D89E18925 /* ScreenDim.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenDim.swift; sourceTree = "<group>"; };
+		38FA190097973BA71678E884 /* DashyStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashyStyle.swift; sourceTree = "<group>"; };
+		405B830050A528DCC49C5150 /* VideoWriterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoWriterTests.swift; sourceTree = "<group>"; };
+		5D12690923599BDB82943715 /* SpeedLimitTiles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeedLimitTiles.swift; sourceTree = "<group>"; };
+		76EA32CF785282BCA70E4A11 /* Intents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Intents.swift; sourceTree = "<group>"; };
+		77235250796133250916E0C4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		7A9985A4393CEC50B55CE36D /* ReviewPromptTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewPromptTests.swift; sourceTree = "<group>"; };
+		7B601B34B65B4036EDF4978C /* porto_osm.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = porto_osm.json; sourceTree = "<group>"; };
+		7BE001172033D702061D89FC /* PiPManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PiPManager.swift; sourceTree = "<group>"; };
+		8073A85E4368B709265CA7EC /* RecordingActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingActivity.swift; sourceTree = "<group>"; };
+		8530ACCFB45C2EBCF19FABE7 /* SpeedAlert.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeedAlert.swift; sourceTree = "<group>"; };
+		937380F9822489914C6B3D2C /* HereSpeedLimitTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HereSpeedLimitTests.swift; sourceTree = "<group>"; };
+		A119E2CE0E674ECFDD9B63DC /* DashyTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = DashyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A7B2F24EF934ED8C94206547 /* DebugStats.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugStats.swift; sourceTree = "<group>"; };
+		AB3B8B87A32463427A4C5080 /* Entitlements.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Entitlements.swift; sourceTree = "<group>"; };
+		BFF818D9778C2C7417CBE98E /* SpeedLimit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeedLimit.swift; sourceTree = "<group>"; };
+		C93DBF8DB23D6877BC38835A /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		CBCD7904A5DCDB85685E46BB /* CameraRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraRecorder.swift; sourceTree = "<group>"; };
+		D2D966C484A813074BF57463 /* Support.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Support.swift; sourceTree = "<group>"; };
+		D57431812804F02221379E94 /* ProFeature.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProFeature.swift; sourceTree = "<group>"; };
+		D86433B1120533A5816DA49D /* Dashy.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Dashy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DB0D6E51D19BC606E068DB3D /* CloudBackup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudBackup.swift; sourceTree = "<group>"; };
+		E0AE56ACAC6F6A8E4E17B445 /* Screens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Screens.swift; sourceTree = "<group>"; };
+		E4CCB21453FF9346B7387833 /* ClipsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipsView.swift; sourceTree = "<group>"; };
+		E7CC3EF956048A0B7BE6618F /* DashyUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = DashyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E88101986B89CF0AF195FB0E /* IncidentReport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IncidentReport.swift; sourceTree = "<group>"; };
+		EC2BB427BB60171C44EFA883 /* PaywallScreenshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallScreenshotTests.swift; sourceTree = "<group>"; };
+		EC737865534EC29DCB30B92C /* DashyLive.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = DashyLive.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		F0C87AB0D77F74FB052A53B6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FDFF6B5E00FFE040E0BAFB5E /* Dashy.storekit */ = {isa = PBXFileReference; path = Dashy.storekit; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		060C5FB46F563946A22BBAE3 /* Dashy */ = {
+			isa = PBXGroup;
+			children = (
+				F0C87AB0D77F74FB052A53B6 /* Assets.xcassets */,
+				CBCD7904A5DCDB85685E46BB /* CameraRecorder.swift */,
+				E4CCB21453FF9346B7387833 /* ClipsView.swift */,
+				DB0D6E51D19BC606E068DB3D /* CloudBackup.swift */,
+				244239AD089D3F5002A2A21D /* DashyApp.swift */,
+				38FA190097973BA71678E884 /* DashyStyle.swift */,
+				A7B2F24EF934ED8C94206547 /* DebugStats.swift */,
+				AB3B8B87A32463427A4C5080 /* Entitlements.swift */,
+				046BEA01473841A7292019FF /* HereSpeedLimit.swift */,
+				E88101986B89CF0AF195FB0E /* IncidentReport.swift */,
+				76EA32CF785282BCA70E4A11 /* Intents.swift */,
+				32408AAE0DAA480C5330AF57 /* LiveActivityController.swift */,
+				C93DBF8DB23D6877BC38835A /* PaywallView.swift */,
+				7BE001172033D702061D89FC /* PiPManager.swift */,
+				D57431812804F02221379E94 /* ProFeature.swift */,
+				8073A85E4368B709265CA7EC /* RecordingActivity.swift */,
+				1BD31F7283267F66B466FAA6 /* ReviewPrompt.swift */,
+				3280C4700797186D89E18925 /* ScreenDim.swift */,
+				E0AE56ACAC6F6A8E4E17B445 /* Screens.swift */,
+				061C7F6F037FF6C2B7ACECC0 /* SettingsView.swift */,
+				8530ACCFB45C2EBCF19FABE7 /* SpeedAlert.swift */,
+				BFF818D9778C2C7417CBE98E /* SpeedLimit.swift */,
+				5D12690923599BDB82943715 /* SpeedLimitTiles.swift */,
+				2E872A7D5884310343C22028 /* StatsView.swift */,
+				D2D966C484A813074BF57463 /* Support.swift */,
+				3110F57CAA46C72C7D86D5BC /* Trips.swift */,
+			);
+			path = Dashy;
+			sourceTree = "<group>";
+		};
+		151D71132242ABD4BFFFF57F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D86433B1120533A5816DA49D /* Dashy.app */,
+				EC737865534EC29DCB30B92C /* DashyLive.appex */,
+				A119E2CE0E674ECFDD9B63DC /* DashyTests.xctest */,
+				E7CC3EF956048A0B7BE6618F /* DashyUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		36DF6EF56FD94429A53D0251 /* DashyTests */ = {
+			isa = PBXGroup;
+			children = (
+				937380F9822489914C6B3D2C /* HereSpeedLimitTests.swift */,
+				7A9985A4393CEC50B55CE36D /* ReviewPromptTests.swift */,
+				2BC54FD390C8C9827186706F /* SpeedLimitTests.swift */,
+				2BB1CE88446FC68450C20D30 /* StoreKitConfigTests.swift */,
+				405B830050A528DCC49C5150 /* VideoWriterTests.swift */,
+				C2AF134C4C7E1CAB052CA414 /* Fixtures */,
+			);
+			path = DashyTests;
+			sourceTree = "<group>";
+		};
+		7221A3FA3DC8DE847A8EF6CB /* DashyUITests */ = {
+			isa = PBXGroup;
+			children = (
+				EC2BB427BB60171C44EFA883 /* PaywallScreenshotTests.swift */,
+			);
+			path = DashyUITests;
+			sourceTree = "<group>";
+		};
+		7AB5951AAE55E1121EBA9AF6 = {
+			isa = PBXGroup;
+			children = (
+				FDFF6B5E00FFE040E0BAFB5E /* Dashy.storekit */,
+				060C5FB46F563946A22BBAE3 /* Dashy */,
+				83395751081364371550F548 /* DashyLive */,
+				36DF6EF56FD94429A53D0251 /* DashyTests */,
+				7221A3FA3DC8DE847A8EF6CB /* DashyUITests */,
+				151D71132242ABD4BFFFF57F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		83395751081364371550F548 /* DashyLive */ = {
+			isa = PBXGroup;
+			children = (
+				08C2FE74CA10CED7327D1911 /* DashyLiveBundle.swift */,
+				77235250796133250916E0C4 /* Info.plist */,
+			);
+			path = DashyLive;
+			sourceTree = "<group>";
+		};
+		C2AF134C4C7E1CAB052CA414 /* Fixtures */ = {
+			isa = PBXGroup;
+			children = (
+				7B601B34B65B4036EDF4978C /* porto_osm.json */,
+			);
+			path = Fixtures;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		261ACAC3F7C117D092A4D274 /* Dashy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ED0F561381119FC61155B7A7 /* Build configuration list for PBXNativeTarget "Dashy" */;
+			buildPhases = (
+				B30DB9E133FF7A6575F12E2E /* Sources */,
+				11AF8D9DD34D31C6F75A59AD /* Resources */,
+				3C8CE122801C1E176643788B /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				59AC08A319BF4050307DF727 /* PBXTargetDependency */,
+			);
+			name = Dashy;
+			packageProductDependencies = (
+			);
+			productName = Dashy;
+			productReference = D86433B1120533A5816DA49D /* Dashy.app */;
+			productType = "com.apple.product-type.application";
+		};
+		62AC00F50C4CD71D9A63E90B /* DashyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C08850B1CD288A5CB1FEE4CA /* Build configuration list for PBXNativeTarget "DashyTests" */;
+			buildPhases = (
+				1C79E41B90EF19C22DF0ED4E /* Sources */,
+				DE2BC776D3ED4E9AB07BFFC0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4EA1A5CC941D36B169509884 /* PBXTargetDependency */,
+			);
+			name = DashyTests;
+			packageProductDependencies = (
+			);
+			productName = DashyTests;
+			productReference = A119E2CE0E674ECFDD9B63DC /* DashyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		65F4BB767BF93A481B0317D4 /* DashyUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9F877F58408BC8948F0BE7B1 /* Build configuration list for PBXNativeTarget "DashyUITests" */;
+			buildPhases = (
+				B44966B3946488A21A85B735 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				55B1497F8B6C80343D74B2F0 /* PBXTargetDependency */,
+			);
+			name = DashyUITests;
+			packageProductDependencies = (
+			);
+			productName = DashyUITests;
+			productReference = E7CC3EF956048A0B7BE6618F /* DashyUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		789E52CB6EFF0566E4753965 /* DashyLive */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE88560FA6C5735869DCD79E /* Build configuration list for PBXNativeTarget "DashyLive" */;
+			buildPhases = (
+				93965D7F756DDB0AE3E8B35C /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DashyLive;
+			packageProductDependencies = (
+			);
+			productName = DashyLive;
+			productReference = EC737865534EC29DCB30B92C /* DashyLive.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		05730FE4015D98DE36509494 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					261ACAC3F7C117D092A4D274 = {
+						DevelopmentTeam = P7ST795XXT;
+						ProvisioningStyle = Automatic;
+					};
+					62AC00F50C4CD71D9A63E90B = {
+						DevelopmentTeam = P7ST795XXT;
+					};
+					65F4BB767BF93A481B0317D4 = {
+						DevelopmentTeam = P7ST795XXT;
+						TestTargetID = 261ACAC3F7C117D092A4D274;
+					};
+					789E52CB6EFF0566E4753965 = {
+						DevelopmentTeam = P7ST795XXT;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = C26D11FFF3B1C15FC2C599F7 /* Build configuration list for PBXProject "Dashy" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7AB5951AAE55E1121EBA9AF6;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 151D71132242ABD4BFFFF57F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				261ACAC3F7C117D092A4D274 /* Dashy */,
+				789E52CB6EFF0566E4753965 /* DashyLive */,
+				62AC00F50C4CD71D9A63E90B /* DashyTests */,
+				65F4BB767BF93A481B0317D4 /* DashyUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		11AF8D9DD34D31C6F75A59AD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EA296F15760F79E409E7F127 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE2BC776D3ED4E9AB07BFFC0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BFBBB792E8FAE27F86D6C34C /* Dashy.storekit in Resources */,
+				7FEF0E3E9227E4E44C87AF42 /* porto_osm.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1C79E41B90EF19C22DF0ED4E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EC566848781DF171CABC3EDB /* HereSpeedLimitTests.swift in Sources */,
+				8CD2DB0F2A8DD051216AEA29 /* ReviewPromptTests.swift in Sources */,
+				4C721A5AE0058DDEB9DBEE3D /* SpeedLimitTests.swift in Sources */,
+				C42BCBFDB5908741CF550A75 /* StoreKitConfigTests.swift in Sources */,
+				BA79530D4BBAD786E4F82D3C /* VideoWriterTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		93965D7F756DDB0AE3E8B35C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D55C1E90684B32894C4D4B68 /* DashyLiveBundle.swift in Sources */,
+				FC086339C6D2FD706E30800A /* RecordingActivity.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B30DB9E133FF7A6575F12E2E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2370ECD7661E94A6112A8552 /* CameraRecorder.swift in Sources */,
+				C886FEA8E8F2F3B576F6D73D /* ClipsView.swift in Sources */,
+				2DDD701FD7FEE66DC20A7996 /* CloudBackup.swift in Sources */,
+				2D75F20C9722E56A3BCB1F7E /* DashyApp.swift in Sources */,
+				2E8EABCA8CC9129B6094F5B5 /* DashyStyle.swift in Sources */,
+				D3FC88695D7960B9FE1EB463 /* DebugStats.swift in Sources */,
+				5884FD2371BDF53F1D523E00 /* Entitlements.swift in Sources */,
+				05BD47F9B81B02A54C1E03FA /* HereSpeedLimit.swift in Sources */,
+				4FBC076CA35125AF0A6D9FBC /* IncidentReport.swift in Sources */,
+				490B7D5A993DA567A194A0A9 /* Intents.swift in Sources */,
+				21E306918DC592DF63C0260E /* LiveActivityController.swift in Sources */,
+				7D5CBE11D3C430ACBCB984F3 /* PaywallView.swift in Sources */,
+				4AE7E1E1B16741F6E5915833 /* PiPManager.swift in Sources */,
+				1F5794A54CF72113B049A247 /* ProFeature.swift in Sources */,
+				D0CEAEC9267A9C2C39E21E83 /* RecordingActivity.swift in Sources */,
+				F83910BDB88AC968CE8DA126 /* ReviewPrompt.swift in Sources */,
+				3852668A761BE67F8191BE94 /* ScreenDim.swift in Sources */,
+				A19D99A3DBFDAC091EA5D59E /* Screens.swift in Sources */,
+				D2956B911F6FF5C6C7DD0650 /* SettingsView.swift in Sources */,
+				523E09ECAD718C30C85B1B4C /* SpeedAlert.swift in Sources */,
+				87A9BE08FF763831FA34901A /* SpeedLimit.swift in Sources */,
+				66E0DD5B3FFB707568182EB4 /* SpeedLimitTiles.swift in Sources */,
+				74F4573FD0A4DDA167C60122 /* StatsView.swift in Sources */,
+				2633B8D252688790918E208E /* Support.swift in Sources */,
+				6E2C7A692D8167F8A43F01E0 /* Trips.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B44966B3946488A21A85B735 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9B16F1FAFE2C86E597C0210D /* PaywallScreenshotTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4EA1A5CC941D36B169509884 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 261ACAC3F7C117D092A4D274 /* Dashy */;
+			targetProxy = 8326EC1939A1EBE490252457 /* PBXContainerItemProxy */;
+		};
+		55B1497F8B6C80343D74B2F0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 261ACAC3F7C117D092A4D274 /* Dashy */;
+			targetProxy = 8F50CADDBE65B65032BB4ED3 /* PBXContainerItemProxy */;
+		};
+		59AC08A319BF4050307DF727 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 789E52CB6EFF0566E4753965 /* DashyLive */;
+			targetProxy = B1212BA7B502B895C6A62162 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0B18AE01A2514F70C5F05B15 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				DEVELOPMENT_TEAM = P7ST795XXT;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DashyLive/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.3;
+				PRODUCT_BUNDLE_IDENTIFIER = app.marcobarbosa.dashy.live;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		1A7443F1758EF13FEDBEBBFA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		1B3CC061AE423F36EB9388CF /* AppStore */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = AppStore;
+		};
+		1B5A48864701FDB7BF3B065D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = P7ST795XXT;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.marcobarbosa.dashy.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Dashy;
+			};
+			name = Debug;
+		};
+		22649413DDA8CB6B64DAC0BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = P7ST795XXT;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.marcobarbosa.dashy.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Dashy;
+			};
+			name = Release;
+		};
+		34F6E7157E25279036966E0F /* AppStore */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Dashy/Dashy.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				DEVELOPMENT_TEAM = P7ST795XXT;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Dashy/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.3;
+				PRODUCT_BUNDLE_IDENTIFIER = app.marcobarbosa.dashy;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = AppStore;
+		};
+		36A0A80D0B4163262F3452FB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		4D5AA03EC327C86FE85C2A6B /* AppStore */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				DEVELOPMENT_TEAM = P7ST795XXT;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DashyLive/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.3;
+				PRODUCT_BUNDLE_IDENTIFIER = app.marcobarbosa.dashy.live;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = AppStore;
+		};
+		5A260EC01EBF1D8EECAB8092 /* AppStore */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = P7ST795XXT;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.marcobarbosa.dashy.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Dashy;
+			};
+			name = AppStore;
+		};
+		7288C0A35F20EF16EC65BEAA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = P7ST795XXT;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.marcobarbosa.dashy.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Dashy.app/Dashy";
+			};
+			name = Release;
+		};
+		7A54AC0B54E6AE0CE4FCFDEC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = P7ST795XXT;
+				FRAMEWORK_SEARCH_PATHS = "$(inherited) $(SDKROOT)/Developer/Library/Frameworks $(PLATFORM_DIR)/Developer/Library/Frameworks";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.marcobarbosa.dashy.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Dashy.app/Dashy";
+			};
+			name = Debug;
+		};
+		80B37BE3736EF2C148C4F094 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Dashy/Dashy.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				DEVELOPMENT_TEAM = P7ST795XXT;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Dashy/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.3;
+				PRODUCT_BUNDLE_IDENTIFIER = app.marcobarbosa.dashy;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B78964F30560D2A0A9E039D8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Dashy/Dashy.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				DEVELOPMENT_TEAM = P7ST795XXT;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Dashy/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.3;
+				PRODUCT_BUNDLE_IDENTIFIER = app.marcobarbosa.dashy;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		BC53471C0A4D82F1C7111026 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				DEVELOPMENT_TEAM = P7ST795XXT;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DashyLive/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.3;
+				PRODUCT_BUNDLE_IDENTIFIER = app.marcobarbosa.dashy.live;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		C512F4886B40AE2CAEB94D21 /* AppStore */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = P7ST795XXT;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.marcobarbosa.dashy.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Dashy.app/Dashy";
+			};
+			name = AppStore;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9F877F58408BC8948F0BE7B1 /* Build configuration list for PBXNativeTarget "DashyUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5A260EC01EBF1D8EECAB8092 /* AppStore */,
+				1B5A48864701FDB7BF3B065D /* Debug */,
+				22649413DDA8CB6B64DAC0BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = AppStore;
+		};
+		C08850B1CD288A5CB1FEE4CA /* Build configuration list for PBXNativeTarget "DashyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C512F4886B40AE2CAEB94D21 /* AppStore */,
+				7A54AC0B54E6AE0CE4FCFDEC /* Debug */,
+				7288C0A35F20EF16EC65BEAA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = AppStore;
+		};
+		C26D11FFF3B1C15FC2C599F7 /* Build configuration list for PBXProject "Dashy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1B3CC061AE423F36EB9388CF /* AppStore */,
+				1A7443F1758EF13FEDBEBBFA /* Debug */,
+				36A0A80D0B4163262F3452FB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = AppStore;
+		};
+		ED0F561381119FC61155B7A7 /* Build configuration list for PBXNativeTarget "Dashy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				34F6E7157E25279036966E0F /* AppStore */,
+				80B37BE3736EF2C148C4F094 /* Debug */,
+				B78964F30560D2A0A9E039D8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = AppStore;
+		};
+		FE88560FA6C5735869DCD79E /* Build configuration list for PBXNativeTarget "DashyLive" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4D5AA03EC327C86FE85C2A6B /* AppStore */,
+				0B18AE01A2514F70C5F05B15 /* Debug */,
+				BC53471C0A4D82F1C7111026 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = AppStore;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 05730FE4015D98DE36509494 /* Project object */;
+}

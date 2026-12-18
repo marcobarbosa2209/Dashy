@@ -1,0 +1,28 @@
+# Dashy
+
+> Dashy is a loop dashcam app for iPhone and Android. It turns a phone into a dashcam: it records the road in one-minute clips, burns the date, time and speed onto every frame, and deletes the oldest minute as it records a new one, so storage never fills up. All video stays on the phone. Free to download; Dashy Pro is an optional upgrade with a 7-day free trial.
+
+Dashy is made by TagAlong, Lda (Braga, Portugal). Contact: hi@dashy-dashcam.com. Support: support@dashy-dashcam.com.
+
+## Get the app
+- [Dashy on the App Store (iPhone)](https://apps.apple.com/app/id6843306586)
+- [Dashy on Google Play (Android)](https://play.google.com/store/apps/details?id=app.marcobarbosa.dashy)
+
+## Key facts
+- What it is: a dashcam app that uses the phone's own camera. No extra hardware.
+- Loop recording: one-minute clips; the oldest minute is replaced by the newest. Free loop lengths are 15, 30 or 45 minutes; Pro allows up to 3 hours.
+- Speed, date and time are burned into the video.
+- Save the last 2 minutes with one tap so the loop cannot overwrite an incident.
+- Background recording: on iPhone a small floating red dot (the recording window) keeps the camera running while you use Maps or music; music and podcasts keep playing. On Android it keeps recording in the background with Save and Stop buttons in the notification.
+- Trips: every drive is logged with route, distance, time and top speed. Free keeps the last 7 days; Pro keeps full history.
+- Privacy: video, location and trips stay on the phone. No account is needed and nothing is uploaded to a server, unless you turn on iCloud backup (Pro, iPhone).
+- Speed is shown in km/h or mph; you can choose units in Settings.
+- Pro features (7-day free trial): cabin camera together with the road camera, High and 4K quality, loops up to 3 hours, speed-limit sign and alert, incident report PDF, iCloud backup (iPhone), full trip history and driving stats. On Android, Pro unlocks the cabin camera, High and 4K quality, longer loops, the speed-limit sign and alert, the incident report PDF and full trip history. Pro is billed through the App Store or Google Play; prices are shown in the app in local currency.
+- Android: available on Google Play. iCloud backup and starting from Siri or Shortcuts are iPhone-only for now.
+- Legal: Dashy is a recording aid, not a safety system. Dashcam and footage-sharing rules differ by country; check local rules and mount the phone where it does not block your view.
+
+## Pages
+- [Home: features, Free vs Pro, FAQ](https://dashy-dashcam.com/)
+- [Privacy Policy](https://dashy-dashcam.com/privacy)
+- [Terms of Use](https://dashy-dashcam.com/terms)
+- [Full text version for LLMs](https://dashy-dashcam.com/llms-full.txt)

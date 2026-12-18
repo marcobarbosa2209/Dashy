@@ -1,0 +1,67 @@
+# Dashy
+
+> Dashy is a loop dashcam app for iPhone and Android. It turns a phone into a dashcam: it records the road in one-minute clips, burns the date, time and speed onto every frame, and deletes the oldest minute as it records a new one, so storage never fills up. All video stays on the phone. Free to download; Dashy Pro is an optional upgrade with a 7-day free trial.
+
+Dashy is made by TagAlong, Lda (Braga, Portugal). Contact: hi@dashy-dashcam.com. Support: support@dashy-dashcam.com.
+
+## Get the app
+- [Dashy on the App Store (iPhone)](https://apps.apple.com/app/id6843306586)
+- [Dashy on Google Play (Android)](https://play.google.com/store/apps/details?id=app.marcobarbosa.dashy)
+
+## Key facts
+- What it is: a dashcam app that uses the phone's own camera. No extra hardware.
+- Loop recording: one-minute clips; the oldest minute is replaced by the newest. Free loop lengths are 15, 30 or 45 minutes; Pro allows up to 3 hours.
+- Speed, date and time are burned into the video.
+- Save the last 2 minutes with one tap so the loop cannot overwrite an incident.
+- Background recording: on iPhone a small floating red dot (the recording window) keeps the camera running while you use Maps or music; music and podcasts keep playing. On Android it keeps recording in the background with Save and Stop buttons in the notification.
+- Trips: every drive is logged with route, distance, time and top speed. Free keeps the last 7 days; Pro keeps full history.
+- Privacy: video, location and trips stay on the phone. No account is needed and nothing is uploaded to a server, unless you turn on iCloud backup (Pro, iPhone).
+- Speed is shown in km/h or mph; you can choose units in Settings.
+- Pro features (7-day free trial): cabin camera together with the road camera, High and 4K quality, loops up to 3 hours, speed-limit sign and alert, incident report PDF, iCloud backup (iPhone), full trip history and driving stats. On Android, Pro unlocks the cabin camera, High and 4K quality, longer loops, the speed-limit sign and alert, the incident report PDF and full trip history. Pro is billed through the App Store or Google Play; prices are shown in the app in local currency.
+- Android: available on Google Play. iCloud backup and starting from Siri or Shortcuts are iPhone-only for now.
+- Legal: Dashy is a recording aid, not a safety system. Dashcam and footage-sharing rules differ by country; check local rules and mount the phone where it does not block your view.
+
+## Pages
+- [Home: features, Free vs Pro, FAQ](https://dashy-dashcam.com/)
+- [Privacy Policy](https://dashy-dashcam.com/privacy)
+- [Terms of Use](https://dashy-dashcam.com/terms)
+- [Full text version for LLMs](https://dashy-dashcam.com/llms-full.txt)
+
+## How it works
+1. Mount the phone on the dash or windshield and tap record.
+2. Drive. Video is saved in one-minute clips with the date, time and your speed burned in. Old minutes are replaced automatically.
+3. Keep the moment. One tap saves the last two minutes so the loop can never overwrite them.
+
+## Free vs Pro
+| Feature | Free | Pro |
+|---|---|---|
+| Loop recording with speed and time on video | Yes | Yes |
+| Loop length | 15, 30 or 45 min | Up to 3 hours |
+| Video quality | Standard | High and 4K |
+| Save the last 2 minutes | Yes | Yes |
+| Trip history | Last 7 days | Full history |
+| Cabin camera | No | Yes |
+| Speed limit sign and alert | No | Yes |
+| Incident report PDF | No | Yes |
+| iCloud backup | No | Yes (iPhone) |
+| Trip video synced to the map | No | Yes |
+| Driving stats | Preview | Yes |
+
+## Frequently asked questions
+### Can I use music or maps while it records?
+On iPhone, Dashy keeps your music and podcasts playing while it records. On Android, it keeps recording in the background, with Save and Stop buttons in the notification.
+
+### Will it fill up my storage?
+No. The loop deletes the oldest minute as it records a new one. Settings shows how much space your loop uses, and warns you when space is low.
+
+### Can it start recording on its own?
+On iPhone, yes, with Siri or a Shortcuts automation. Dashy shows you how to set it up in Settings. On Android this is coming later.
+
+### Does it work on Android?
+Yes, Dashy is on Google Play. Dashy Pro and its free trial work there too. Some features are on iPhone only for now: iCloud backup and starting from Siri or Shortcuts.
+
+### Is a dashcam allowed where I drive?
+Rules on dashcams and sharing footage differ by country. Check the rules where you drive, and mount your phone where it does not block your view.
+
+### How does loop recording work?
+Dashy records in one-minute clips and automatically overwrites the oldest clip as it records a new one, so the loop never runs out of space. It stamps your GPS speed, date and time on the video, and one tap saves the last 2 minutes so they cannot be overwritten.
